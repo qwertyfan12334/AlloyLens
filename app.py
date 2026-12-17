@@ -48,7 +48,7 @@ st.set_page_config(
 st.markdown("""
 <style>
 .stApp {
-    background-color: #f5f7fb;
+    background-color: #E9EDF5;;
 }
 
 .main-title {
