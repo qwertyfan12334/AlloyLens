@@ -3,7 +3,7 @@
 
 AlloyLens is a machine learning project that estimates the yield strength of steel alloys from their elemental composition. It uses composition data from the **Matbench Steels** dataset and an **Extra Trees Regressor** model, presented through an interactive Streamlit application.
 
-**[Launch AlloyLens].(https://alloylens-76qhwahvzvz7a69tdstf4a.streamlit.app)**
+**[Launch AlloyLens](https://alloylens-76qhwahvzvz7a69tdstf4a.streamlit.app)**
 
 ---
 
