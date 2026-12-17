@@ -12,6 +12,7 @@ st.set_page_config(
     page_icon="🔬",
     layout="wide"
 )
+st.write("DEBUG THEME:", st.get_option("theme.backgroundColor"))
 
 model = joblib.load("alloylens_model.pkl")
 features = joblib.load("alloylens_features.pkl")
@@ -54,9 +55,10 @@ c2.metric("Test RMSE", "94.82 MPa")
 c3.metric("Test R²", "0.870")
 
 st.caption(
-    "Held-out test set results. Five-fold training cross-validation: "
-    "MAE 85.18 MPa ±  (see project evaluation); "
-    "R² 0.845 on average."
+    "Held-out test set results. "
+    "Five-fold cross-validation: "
+    "MAE 85.18 ± 13.29 MPa | "
+    "R² 0.845 ± 0.081."
 )
 
 st.divider()
