@@ -37,6 +37,9 @@ The elements used as model features are:
 ### Yield Strength Prediction
 ![AlloyLens Prediction Results](screenshots/03-prediction.png)
 
+### About
+![About AlloyLens](screenshots/04-about.png)
+
 ## Methodology
 
 The project follows this workflow:
