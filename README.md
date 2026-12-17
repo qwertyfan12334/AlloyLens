@@ -26,6 +26,17 @@ The elements used as model features are:
 
 `Fe, C, Mn, Si, Cr, Ni, Mo, V, Nb, Co, Al, Ti, N, W`
 
+## Application Screenshots
+
+### Main Dashboard
+![AlloyLens Dashboard](screenshots/01-homepage.png)
+
+### Composition Input
+![Elemental Composition Input](screenshots/02-composition-input.png)
+
+### Yield Strength Prediction
+![AlloyLens Prediction Results](screenshots/03-prediction.png)
+
 ## Methodology
 
 The project follows this workflow:
@@ -152,3 +163,5 @@ Potential future improvements include expanding the dataset, incorporating proce
 ---
 
 **Disclaimer:** AlloyLens is an educational machine learning project. Its predictions are estimates and should not be used as substitutes for experimental testing or validated engineering material specifications.
+
+
