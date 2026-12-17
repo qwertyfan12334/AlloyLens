@@ -45,28 +45,36 @@ st.set_page_config(
 # 4. Custom styling
 # -----------------------------
 
+# -----------------------------
+# 4. Custom styling
+# -----------------------------
 
 st.markdown("""
 <style>
-/* Main page background */
-.stApp,
-[data-testid="stAppViewContainer"] {
-    background: #E9EDF5 !important;
+
+/* Force the main application background */
+html, body, #root,
+[data-testid="stApp"],
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"] {
+    background-color: #DCE3EF !important;
+    color: #18213A !important;
 }
 
-/* Header */
+/* Hide unnecessary header background */
 [data-testid="stHeader"] {
-    background: #E9EDF5 !important;
+    background-color: #DCE3EF !important;
 }
 
-/* Main content spacing */
+/* Main content width and spacing */
 .block-container {
     max-width: 1200px;
     padding-top: 2.5rem;
     padding-bottom: 3rem;
 }
 
-/* Main title */
+/* Title */
 .main-title {
     font-size: 42px;
     font-weight: 800;
@@ -83,27 +91,39 @@ st.markdown("""
 
 /* Metric cards */
 div[data-testid="stMetric"] {
-    background: #FFFFFF;
+    background-color: #FFFFFF !important;
     padding: 20px;
     border-radius: 12px;
-    border: 1px solid #DCE2EF;
+    border: 1px solid #CDD5E3;
 }
 
-/* Input fields */
-div[data-testid="stNumberInput"] {
-    background: #FFFFFF;
+/* Number inputs */
+div[data-testid="stNumberInput"] input {
+    background-color: #FFFFFF !important;
+    color: #18213A !important;
+    border: 1px solid #CDD5E3 !important;
     border-radius: 8px;
 }
 
-/* Section headings */
-h2, h3 {
-    color: #18213A;
+/* Headings */
+h1, h2, h3 {
+    color: #14213D !important;
+}
+
+/* Buttons */
+.stButton button {
+    background-color: #6558D3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
 }
 
 /* Dividers */
 hr {
-    border-color: #D5DCE9;
+    border-color: #CDD5E3;
 }
+
 </style>
 """, unsafe_allow_html=True)
 
